@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecg-arrhythmia-pipeline"
+version = "1.0.0"
+description = "Educational synthetic ECG generation, QRS detection, HRV analysis and rhythm screening"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.6",
+]
+
+[project.scripts]
+ecg-arrhythmia-pipeline = "ecg_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ECG analysis: sinus_tachycardia</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 980px; line-height: 1.5; padding: 0 1rem; }
+.scope { border-left: 4px solid #b00020; background: #fff3f3; padding: 0.8rem 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #bbb; padding: 0.4rem 0.6rem; text-align: left; }
+img { max-width: 100%; height: auto; }
+code { background: #eee; padding: 0.1rem 0.3rem; }
+</style>
+</head>
+<body>
+<h1>ECG analysis report: sinus_tachycardia</h1>
+<p class="scope"><strong>Scope:</strong> Educational/research tool for synthetic ECG signals only. This report is not a medical diagnosis and must not be used for patient care.</p>
+<p>Primary screening label: <code>tachycardia_rate_flag</code></p>
+<img src="ecg.png" alt="ECG and RR tachogram plot">
+<h2>HR and HRV features</h2>
+<table><tr><th>Feature</th><th>Value</th><th>Unit</th></tr><tr><td>Detected beats</td><td>117</td><td>count</td></tr>
+<tr><td>RR intervals</td><td>116</td><td>count</td></tr>
+<tr><td>Mean HR</td><td>119.96</td><td>bpm</td></tr>
+<tr><td>Mean RR</td><td>500.17</td><td>ms</td></tr>
+<tr><td>Median RR</td><td>498.00</td><td>ms</td></tr>
+<tr><td>SDNN</td><td>12.86</td><td>ms</td></tr>
+<tr><td>RMSSD</td><td>18.24</td><td>ms</td></tr>
+<tr><td>SDSD</td><td>18.32</td><td>ms</td></tr>
+<tr><td>pNN50</td><td>0.00</td><td>%</td></tr>
+<tr><td>CV of RR</td><td>0.0257</td><td>ratio</td></tr>
+<tr><td>pRR3.25%</td><td>42.61</td><td>%</td></tr>
+<tr><td>LF power</td><td>3.65</td><td>ms²</td></tr>
+<tr><td>HF power</td><td>40.46</td><td>ms²</td></tr>
+<tr><td>LF/HF</td><td>0.090</td><td>ratio</td></tr>
+<tr><td>Poincaré SD1</td><td>12.96</td><td>ms</td></tr>
+<tr><td>Poincaré SD2</td><td>12.76</td><td>ms</td></tr>
+<tr><td>Sample entropy</td><td>1.451</td><td>nats</td></tr>
+<tr><td>Shannon entropy</td><td>3.579</td><td>bits</td></tr></table>
+<h2>Screening findings</h2>
+<ul><li><strong>Tachycardia-rate flag</strong>: mean HR 119.96 bpm. Rule: mean HR &gt; 100 bpm.</li></ul>
+
+        <h2>Detector evaluation</h2>
+        <table>
+          <tr><th>Metric</th><th>Value</th></tr>
+          <tr><td>Sensitivity</td><td>1.0000</td></tr>
+          <tr><td>Positive predictive value</td><td>1.0000</td></tr>
+          <tr><td>R-peak timing MAE</td><td>0.342 ms</td></tr>
+          <tr><td>Ground-truth HR</td><td>119.959 bpm</td></tr>
+          <tr><td>Measured HR</td><td>119.959 bpm</td></tr>
+        </table>
+        
+<h2>Limitations</h2>
+<p>Synthetic Gaussian morphology and rule-based screening cannot represent real patient ECG interpretation. Frequency-domain HRV from short recordings is a methodological estimate, not a standardized clinical measurement.</p>
+</body>
+</html>

@@ -1,0 +1,25 @@
+case                                      expected                                      observed                                      result
+--------------------------------------------------------------------------------------------------------------------------------------------
+hand_sdnn                                  22.803509                                      22.803509                                      PASS
+  RR = [800, 820, 780, 800, 840] ms; sample SD
+hand_rmssd                                 31.622777                                      31.622777                                      PASS
+  successive differences [20, -40, 20, 40] ms
+hand_poincare                              SD1 24.494897, SD2 20.976177                   SD1 24.494897, SD2 20.976177                   PASS
+  SDSD = sqrt(1200) ms
+hand_pnn50                                 NN50 3, pNN50 100.000000%                      NN50 3, pNN50 100.000000%                      PASS
+  successive differences [100, -120, 70] ms
+notch_50hz_energy_reduction                > 90%                                          99.999%                                        PASS
+  Welch energy in 49–51 Hz before/after notch
+clean_qrs_detection                        Se >= 0.98, PPV >= 0.98, MAE < 20 ms           Se 1.0000, PPV 1.0000, MAE 0.125 ms            PASS
+  normal_clean synthetic scenario
+clean_heart_rate                           absolute error < 2 bpm                         0.000 bpm                                      PASS
+  truth 64.837 bpm; measured 64.837 bpm
+tachycardia_screen                         tachycardia_rate_flag                          tachycardia_rate_flag                          PASS
+  measured HR 119.959 bpm
+bradycardia_screen                         bradycardia_rate_flag                          bradycardia_rate_flag                          PASS
+  measured HR 44.615 bpm
+af_like_screen                             suspected_af_pattern                           suspected_af_pattern                           PASS
+  pRR3.25% 92.105%
+pvc_screen                                 8 PVC-like beats                               8 PVC-like beats                               PASS
+  premature timing plus wide/high-energy morphology
+11/11 validation cases passed

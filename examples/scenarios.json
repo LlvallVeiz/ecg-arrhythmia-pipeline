@@ -1,0 +1,134 @@
+[
+  {
+    "name": "normal_clean",
+    "rhythm": "normal_sinus",
+    "duration_s": 60.0,
+    "fs_hz": 250.0,
+    "target_bpm": 65.0,
+    "seed": 101,
+    "rr_std_s": 0.025,
+    "respiratory_modulation_s": 0.012,
+    "respiratory_hz": 0.25,
+    "pvc_every": 7,
+    "pvc_coupling_ratio": 0.62,
+    "af_rr_log_std": 0.22,
+    "noise": {
+      "baseline_wander_amp_mv": 0.0,
+      "baseline_wander_hz": 0.25,
+      "powerline_amp_mv": 0.0,
+      "powerline_hz": 50.0,
+      "emg_std_mv": 0.0,
+      "white_std_mv": 0.0
+    }
+  },
+  {
+    "name": "normal_noisy",
+    "rhythm": "normal_sinus",
+    "duration_s": 60.0,
+    "fs_hz": 250.0,
+    "target_bpm": 68.0,
+    "seed": 102,
+    "rr_std_s": 0.025,
+    "respiratory_modulation_s": 0.012,
+    "respiratory_hz": 0.25,
+    "pvc_every": 7,
+    "pvc_coupling_ratio": 0.62,
+    "af_rr_log_std": 0.22,
+    "noise": {
+      "baseline_wander_amp_mv": 0.18,
+      "baseline_wander_hz": 0.25,
+      "powerline_amp_mv": 0.08,
+      "powerline_hz": 50.0,
+      "emg_std_mv": 0.025,
+      "white_std_mv": 0.006
+    }
+  },
+  {
+    "name": "sinus_tachycardia",
+    "rhythm": "sinus_tachycardia",
+    "duration_s": 60.0,
+    "fs_hz": 250.0,
+    "target_bpm": 120.0,
+    "seed": 103,
+    "rr_std_s": 0.012,
+    "respiratory_modulation_s": 0.006,
+    "respiratory_hz": 0.25,
+    "pvc_every": 7,
+    "pvc_coupling_ratio": 0.62,
+    "af_rr_log_std": 0.22,
+    "noise": {
+      "baseline_wander_amp_mv": 0.08,
+      "baseline_wander_hz": 0.25,
+      "powerline_amp_mv": 0.03,
+      "powerline_hz": 50.0,
+      "emg_std_mv": 0.012,
+      "white_std_mv": 0.004
+    }
+  },
+  {
+    "name": "sinus_bradycardia",
+    "rhythm": "sinus_bradycardia",
+    "duration_s": 60.0,
+    "fs_hz": 250.0,
+    "target_bpm": 45.0,
+    "seed": 104,
+    "rr_std_s": 0.04,
+    "respiratory_modulation_s": 0.018,
+    "respiratory_hz": 0.25,
+    "pvc_every": 7,
+    "pvc_coupling_ratio": 0.62,
+    "af_rr_log_std": 0.22,
+    "noise": {
+      "baseline_wander_amp_mv": 0.08,
+      "baseline_wander_hz": 0.25,
+      "powerline_amp_mv": 0.03,
+      "powerline_hz": 50.0,
+      "emg_std_mv": 0.012,
+      "white_std_mv": 0.004
+    }
+  },
+  {
+    "name": "af_like",
+    "rhythm": "af_like",
+    "duration_s": 60.0,
+    "fs_hz": 250.0,
+    "target_bpm": 82.0,
+    "seed": 105,
+    "rr_std_s": 0.025,
+    "respiratory_modulation_s": 0.012,
+    "respiratory_hz": 0.25,
+    "pvc_every": 7,
+    "pvc_coupling_ratio": 0.62,
+    "af_rr_log_std": 0.22,
+    "noise": {
+      "baseline_wander_amp_mv": 0.08,
+      "baseline_wander_hz": 0.25,
+      "powerline_amp_mv": 0.03,
+      "powerline_hz": 50.0,
+      "emg_std_mv": 0.012,
+      "white_std_mv": 0.004
+    }
+  },
+  {
+    "name": "pvc",
+    "rhythm": "pvc",
+    "duration_s": 60.0,
+    "fs_hz": 250.0,
+    "target_bpm": 68.0,
+    "seed": 106,
+    "rr_std_s": 0.025,
+    "respiratory_modulation_s": 0.012,
+    "respiratory_hz": 0.25,
+    "pvc_every": 7,
+    "pvc_coupling_ratio": 0.62,
+    "af_rr_log_std": 0.22,
+    "noise": {
+      "baseline_wander_amp_mv": 0.08,
+      "baseline_wander_hz": 0.25,
+      "powerline_amp_mv": 0.03,
+      "powerline_hz": 50.0,
+      "emg_std_mv": 0.012,
+      "white_std_mv": 0.004
+    }
+  }
+]

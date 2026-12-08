@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ECG analysis: sinus_bradycardia</title>
+<style>
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 980px; line-height: 1.5; padding: 0 1rem; }
+.scope { border-left: 4px solid #b00020; background: #fff3f3; padding: 0.8rem 1rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #bbb; padding: 0.4rem 0.6rem; text-align: left; }
+img { max-width: 100%; height: auto; }
+code { background: #eee; padding: 0.1rem 0.3rem; }
+</style>
+</head>
+<body>
+<h1>ECG analysis report: sinus_bradycardia</h1>
+<p class="scope"><strong>Scope:</strong> Educational/research tool for synthetic ECG signals only. This report is not a medical diagnosis and must not be used for patient care.</p>
+<p>Primary screening label: <code>bradycardia_rate_flag</code></p>
+<img src="ecg.png" alt="ECG and RR tachogram plot">
+<h2>HR and HRV features</h2>
+<table><tr><th>Feature</th><th>Value</th><th>Unit</th></tr><tr><td>Detected beats</td><td>44</td><td>count</td></tr>
+<tr><td>RR intervals</td><td>43</td><td>count</td></tr>
+<tr><td>Mean HR</td><td>44.62</td><td>bpm</td></tr>
+<tr><td>Mean RR</td><td>1344.84</td><td>ms</td></tr>
+<tr><td>Median RR</td><td>1340.00</td><td>ms</td></tr>
+<tr><td>SDNN</td><td>37.43</td><td>ms</td></tr>
+<tr><td>RMSSD</td><td>61.75</td><td>ms</td></tr>
+<tr><td>SDSD</td><td>62.49</td><td>ms</td></tr>
+<tr><td>pNN50</td><td>38.10</td><td>%</td></tr>
+<tr><td>CV of RR</td><td>0.0278</td><td>ratio</td></tr>
+<tr><td>pRR3.25%</td><td>40.48</td><td>%</td></tr>
+<tr><td>LF power</td><td>124.32</td><td>ms²</td></tr>
+<tr><td>HF power</td><td>585.58</td><td>ms²</td></tr>
+<tr><td>LF/HF</td><td>0.212</td><td>ratio</td></tr>
+<tr><td>Poincaré SD1</td><td>44.19</td><td>ms</td></tr>
+<tr><td>Poincaré SD2</td><td>29.14</td><td>ms</td></tr>
+<tr><td>Sample entropy</td><td>1.386</td><td>nats</td></tr>
+<tr><td>Shannon entropy</td><td>3.598</td><td>bits</td></tr></table>
+<h2>Screening findings</h2>
+<ul><li><strong>Bradycardia-rate flag</strong>: mean HR 44.62 bpm. Rule: mean HR &lt; 60 bpm.</li></ul>
+
+        <h2>Detector evaluation</h2>
+        <table>
+          <tr><th>Metric</th><th>Value</th></tr>
+          <tr><td>Sensitivity</td><td>1.0000</td></tr>
+          <tr><td>Positive predictive value</td><td>1.0000</td></tr>
+          <tr><td>R-peak timing MAE</td><td>0.182 ms</td></tr>
+          <tr><td>Ground-truth HR</td><td>44.615 bpm</td></tr>
+          <tr><td>Measured HR</td><td>44.615 bpm</td></tr>
+        </table>
+        
+<h2>Limitations</h2>
+<p>Synthetic Gaussian morphology and rule-based screening cannot represent real patient ECG interpretation. Frequency-domain HRV from short recordings is a methodological estimate, not a standardized clinical measurement.</p>
+</body>
+</html>
